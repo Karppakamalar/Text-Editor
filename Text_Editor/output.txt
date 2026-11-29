@@ -1,0 +1,3 @@
+TestingHello World
+Welcome to Text Editor
+Learning C Programming
